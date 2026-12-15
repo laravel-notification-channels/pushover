@@ -17,6 +17,7 @@ This package makes it easy to send Pushover notifications with Laravel Notificat
 - [Usage](#usage)
     - [Advanced usage and configuration](#advanced-usage-and-configuration)
     - [Available Message methods](#available-message-methods)
+- [Other languages](#other-languages)
 - [Changelog](#changelog)
 - [Testing](#testing)
 - [Security](#security)
@@ -149,6 +150,10 @@ public function routeNotificationForPushover() {
 | `emergencyPriority($retryTimeout, $expireAfter)`     | Sets the priority to emergency and accepts integer values for the retry timeout and expiry time (in seconds). |
 | `callback($callbackUrl)`                             | Sets a publicly-accessible URL that Pushover will send a request to when the user has acknowledged your notification for an emergency notification. |
 | `ttl($seconds)`                                      | Accepts an integer value for the [time to live](https://pushover.net/api#ttl) in seconds, after which the message is automatically deleted from the devices it was delivered to. Ignored for emergency priority messages. |
+
+## Other languages
+
+- **Rust:** [`laravel-pushover`](https://crates.io/crates/laravel-pushover) ([repository](https://github.com/francofgp/laravel-pushover-rust)) is a community port of this package for [Laravel for Rust](https://github.com/laravel/rust-framework).
 
 ## Changelog
 
