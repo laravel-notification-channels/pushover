@@ -153,6 +153,7 @@ public function routeNotificationForPushover() {
 
 ## Other languages
 
+- **Go:** [`laravel-pushover-go`](https://pkg.go.dev/github.com/francofgp/laravel-pushover-go) ([repository](https://github.com/francofgp/laravel-pushover-go)) is a community port of this package for [Laravel for Go](https://go.laravel.com).
 - **Rust:** [`laravel-pushover`](https://crates.io/crates/laravel-pushover) ([repository](https://github.com/francofgp/laravel-pushover-rust)) is a community port of this package for [Laravel for Rust](https://github.com/laravel/rust-framework).
 
 ## Changelog
